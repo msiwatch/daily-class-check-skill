@@ -18,7 +18,7 @@ You need four things. If one is missing, say which and ask for it once; don't gu
 
 Also confirm: the **class start time and length** (for late and partial attendance), the **class time zone**, and the **teacher's name** for signing emails. If the user gives no thresholds, use the defaults in step 1. If a deadline has a date but no time, use 11:59 pm in the class time zone and say so in "Needs your check".
 
-**Convert every timestamp to the class time zone before comparing anything.** Form and LMS exports are often in UTC (look for "UTC", "Z" or "+00:00"); Zoom and Meet exports use the host's local time. If a file's time zone isn't stated anywhere, ask.
+**Convert every timestamp to the class time zone before comparing anything.** Form and LMS exports are often in UTC (look for "UTC", "Z" or "+00:00"); Zoom and Meet exports use the host's local time. If a Zoom or Meet export doesn't state its time zone but the host joined within a few minutes of the class start in the class time zone, treat it as the class time zone and note that under "Needs your check". Ask only when a file's time zone can't be worked out this way.
 
 ## 1. Attendance
 
@@ -58,7 +58,7 @@ Every email follows this shape:
 - **Greeting** with the student's first name.
 - **One specific thing they did well** (a score, a hard question they got right, or "thanks for submitting on time"). If nothing applies, thank them for their effort this week.
 - **Mistakes to fix:** at most three, most important first. For each: the question, what went wrong in plain words, and the correct method or answer, in one or two sentences. Show working for maths. If there are more than three, add one line saying the teacher will go through the rest in class.
-- **Attendance or missing work** (only if it applies): state the fact and the next step, e.g. "Assignment 2 is still missing. Please submit it by Friday 5 pm." If the note gives a reason such as illness, be kind: wish them well and say how to catch up, rather than flagging the absence.
+- **Attendance or missing work** (only if it applies): state the fact and the next step, e.g. "Assignment 2 is still missing. Please submit it by Friday 5 pm." If the inputs give no catch-up deadline, write `[date]` for the teacher to fill in and list it under "Needs your check"; never invent one. If the note gives a reason such as illness, be kind: wish them well and say how to catch up, rather than flagging the absence.
 - **Close:** one encouraging line and an offer of help, then the teacher's name.
 
 Rules for every email:
